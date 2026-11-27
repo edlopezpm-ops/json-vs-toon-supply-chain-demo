@@ -130,11 +130,36 @@ json-vs-toon-supply-chain-demo/
 
 ## License
 
-MIT
+<!-- (kommiBo) Preserve the project MIT grant and expose the pinned dependency notice. -->
+[MIT](LICENSE). The existing project grant remains unchanged. See
+[Third-party notices](THIRD_PARTY_NOTICES.md) for the verbatim MIT notice shipped
+with the pinned `@toon-format/toon` dependency.
 
 ## Governance
 
+<!-- (kommiBo) Reproducible contribution guidance and permission boundaries. -->
+See [Contributing](CONTRIBUTING.md) for project-specific checks, useful bug reports and PR expectations.
+
 Changes are scoped, validated, and reviewed through the AEKR engineering workflow. Contributions should use a pull request and must keep `npm test` passing; generated output changes must be intentional and reviewed with their source change. The PR author and reviewer are distinct technical actors under one HOC authority; this separation is an operational control, not an independent audit.
+
+<!-- (kommiBo) Source-backed documentation navigation. -->
+## Engineering recipes
+
+See the [engineering notes](docs/engineering-notes/README.md) for reproducible examples, source references and validation limits.
+
+
+<!-- (kommiBo) Project-specific behavior, privacy and permission boundaries. -->
+## Privacy, use and permissions
+
+The generator writes two local files and invokes no model service. JSON and TOON
+contain the same source values; serialization does not anonymize them. See the
+data-handling guide before replacing the fictional fixture or publishing new outputs.
+
+- [Privacy notice](PRIVACY.md): project processing, hosting and requests.
+- [Use and service boundaries](TERMS.md): intended use and license precedence.
+- [Licensing inventory](docs/licensing.md): project, dependency and AEKR provenance scopes.
+- [Data handling](docs/data-handling.md): local artifacts and publication checks.
+- [Security reporting](SECURITY.md): private reports and support limits.
 
 ---
 
