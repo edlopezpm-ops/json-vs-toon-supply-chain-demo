@@ -9,7 +9,7 @@ The root LICENSE grants MIT permissions subject to its notice conditions. These 
 | Component | Evidence and licensing boundary |
 |---|---|
 | Project code and associated documentation | Root `LICENSE` and `package.json` declare MIT. Preserve the copyright and permission notice in copies or substantial portions. |
-| `@toon-format/toon` | Manifest and lockfile pin `4.1.1`. Its installed package metadata and LICENSE declare MIT, copyright 2025-PRESENT Johann Schopplich. The [bundled verbatim notice](../THIRD_PARTY_NOTICES.md) makes that notice available without inspecting an installed environment. Preserve it when distributing the dependency. The lockfile's integrity hash is not a license grant. |
+| `@toon-format/toon` | Manifest and lockfile pin `4.4.0`. Its installed package metadata and LICENSE declare MIT, copyright 2025-PRESENT Johann Schopplich. The [bundled verbatim notice](../THIRD_PARTY_NOTICES.md) makes that notice available without inspecting an installed environment. Preserve it when distributing the dependency. The lockfile's integrity hash is not a license grant. |
 | Illustrations in `assets/` | Keep existing provenance; do not infer a separate trademark or endorsement grant from a format illustration. |
 
 ## AEKR provenance has a bounded scope

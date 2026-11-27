@@ -2,7 +2,7 @@
 
 # Third-party notices
 
-This notice reproduces the license shipped with `@toon-format/toon` **4.1.1**, the
+This notice reproduces the license shipped with `@toon-format/toon` **4.4.0**, the
 runtime dependency pinned in [package.json](package.json) and [package-lock.json](package-lock.json).
 Upstream project: [toon-format/toon](https://github.com/toon-format/toon).
 Copyright holder: Johann Schopplich, as stated in the verbatim notice below.
@@ -13,7 +13,7 @@ and unchanged. This document adds no restriction to either grant and is not an
 exhaustive inventory of development tools or the Node.js runtime. Recheck the shipped
 notice whenever the pinned dependency changes.
 
-## @toon-format/toon 4.1.1 — verbatim LICENSE
+## @toon-format/toon 4.4.0 — verbatim LICENSE
 
 ```text
 MIT License
